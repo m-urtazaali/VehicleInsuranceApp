@@ -1,0 +1,35 @@
+﻿@model IEnumerable<VehicleInsuranceApp.Models.Claim>
+@{
+    ViewData["Title"] = "Claims Report";
+}
+
+<h3>All Claims</h3>
+<a class="btn btn-outline-danger mb-3" href="/Reports/ExportClaimsToPdf" target="_blank">
+    Export to PDF
+</a>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Claim #</th>
+            <th>Policy #</th>
+            <th>Customer</th>
+            <th>Accident Date</th>
+            <th>Insured</th>
+            <th>Claimable</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var claim in Model)
+        {
+            <tr>
+                <td>@claim.ClaimNumber</td>
+                <td>@claim.PolicyNumber</td>
+                <td>@claim.CustomerName</td>
+                <td>@claim.DateOfAccident?.ToString("dd-MM-yyyy")</td>
+                <td>$@claim.InsuredAmount</td>
+                <td>$@claim.ClaimableAmount</td>
+            </tr>
+        }
+    </tbody>
+</table> 

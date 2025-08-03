@@ -1,0 +1,116 @@
+﻿@using VehicleInsuranceApp.ViewModels
+@model AdminDashboardViewModel
+@{
+    ViewData["Title"] = "Admin Dashboard";
+}
+
+<div class="container-fluid p-4">
+    <h2>Vehicle Insurance Admin Dashboard</h2>
+
+    <!-- Top Cards -->
+    <div class="row mb-4 text-white">
+        <div class="col-md-3">
+            <div class="card bg-primary">
+                <div class="card-body">
+                    <h5>Total Customers</h5>
+                    <h3>@Model.TotalCustomers</h3>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card bg-success">
+                <div class="card-body">
+                    <h5>Total Policies</h5>
+                    <h3>@Model.TotalPolicies</h3>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card bg-info">
+                <div class="card-body">
+                    <h5>Total Claims</h5>
+                    <h3>@Model.TotalClaims</h3>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card bg-warning">
+                <div class="card-body">
+                    <h5>Total Revenue</h5>
+                    <h3>$@Model.TotalRevenue?.ToString("N0") ?? "0"</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Claims Pie Chart -->
+    <div class="row mb-4">
+        <div class="col-md-6">
+            <canvas id="claimsChart"></canvas>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-header">Quick Access</div>
+                <div class="card-body">
+                    <a class="btn btn-outline-primary m-1" href="/Customers">Manage Customers</a>
+                    <a class="btn btn-outline-primary m-1" href="/Vehicles">Manage Vehicles</a>
+                    <a class="btn btn-outline-primary m-1" href="/Policies">Manage Policies</a>
+                    <a class="btn btn-outline-primary m-1" href="/Claims">Manage Claims</a>
+                    <a class="btn btn-outline-primary m-1" href="/Billing">Billing</a>
+                    <a class="btn btn-outline-primary m-1" href="/CompanyExpenses">Expenses</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Recent Policies -->
+    <div class="row">
+        <div class="col-md-12">
+            <h4>Recent Policies</h4>
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th>Policy #</th>
+                        <th>Customer</th>
+                        <th>Vehicle</th>
+                        <th>Date</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var policy in Model.RecentPolicies)
+                    {
+                        <tr>
+                            <td>@policy.PolicyNumber</td>
+                            <td>@policy.CustomerName</td>
+                            <td>@policy.VehicleName</td>
+                            <td>
+                                @(policy.PolicyDate.HasValue? policy.PolicyDate.Value.ToString("yyyy-MM-dd") : "")
+                            </td>
+                            <td><a href="/Policies/Details/@policy.PolicyNumber" class="btn btn-sm btn-secondary">View</a></td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        const ctx = document.getElementById('claimsChart');
+        const chart = new Chart(ctx, {
+            type: 'doughnut',
+            data: {
+                labels: @Html.Raw(Json.Serialize(Model.ClaimSummary.Select(c => c.Status))),
+                datasets: [{
+                    data: @Html.Raw(Json.Serialize(Model.ClaimSummary.Select(c => c.Count))),
+                    backgroundColor: ['#28a745', '#ffc107', '#dc3545']
+                }]
+            }
+        });
+    </script>
+}

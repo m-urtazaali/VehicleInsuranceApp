@@ -1,0 +1,35 @@
+﻿@model IEnumerable<VehicleInsuranceApp.Models.Policy>
+@{
+    ViewData["Title"] = "Lapsed Policies";
+}
+
+<h3 class="mb-3">@ViewData["Title"]</h3>
+<a class="btn btn-outline-danger mb-3" href="/Reports/ExportLapsedToPdf" target="_blank">
+    Export to PDF
+</a>
+
+<table class="table table-bordered table-hover">
+    <thead class="table-light">
+        <tr>
+            <th>Policy #</th>
+            <th>Customer Name</th>
+            <th>Vehicle</th>
+            <th>Start Date</th>
+            <th>Duration (months)</th>
+            <th>End Date</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var p in Model)
+        {
+            <tr class="table-danger">
+                <td>@p.PolicyNumber</td>
+                <td>@p.CustomerName</td>
+                <td>@p.VehicleName</td>
+                <td>@p.PolicyDate?.ToString("yyyy-MM-dd")</td>
+                <td>@p.PolicyDuration</td>
+                <td>@p.PolicyEndDate?.ToString("yyyy-MM-dd")</td>
+            </tr>
+        }
+    </tbody>
+</table>

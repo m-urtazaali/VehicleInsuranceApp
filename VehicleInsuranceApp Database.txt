@@ -1,0 +1,93 @@
+create database VehicleInsuranceApp
+use VehicleInsuranceApp
+CREATE TABLE Customers (
+    CustomerID INT PRIMARY KEY IDENTITY(1,1),
+    CustomerName NVARCHAR(100),
+    CustomerAdd NVARCHAR(255),
+    CustomerPhoneNumber BIGINT
+);
+
+CREATE TABLE Vehicles (
+    VehicleID INT PRIMARY KEY IDENTITY(1,1),
+    VehicleName NVARCHAR(100),
+    VehicleOwnerName NVARCHAR(100),
+    VehicleModel NVARCHAR(100),
+    VehicleVersion NVARCHAR(50),
+    VehicleRate DECIMAL(18, 2),
+    VehicleBodyNumber NVARCHAR(100),
+    VehicleEngineNumber NVARCHAR(100),
+    VehicleNumber NVARCHAR(50)
+);
+
+CREATE TABLE Estimates (
+    EstimateNumber INT PRIMARY KEY IDENTITY(1,1),
+    CustomerID INT FOREIGN KEY REFERENCES Customers(CustomerID),
+    CustomerName NVARCHAR(100),
+    CustomerPhoneNumber BIGINT,
+    VehicleName NVARCHAR(100),
+    VehicleModel NVARCHAR(100),
+    VehicleRate DECIMAL(18,2),
+    VehicleWarranty NVARCHAR(100),
+    VehiclePolicyType NVARCHAR(100)
+);
+
+CREATE TABLE Policies (
+    PolicyNumber INT PRIMARY KEY IDENTITY(1,1),
+    PolicyDate DATE,
+    PolicyDuration INT,
+    CustomerID INT FOREIGN KEY REFERENCES Customers(CustomerID),
+    CustomerName NVARCHAR(100),
+    CustomerAdd NVARCHAR(255),
+    CustomerPhoneNumber BIGINT,
+    VehicleNumber NVARCHAR(50),
+    VehicleName NVARCHAR(100),
+    VehicleModel NVARCHAR(100),
+    VehicleVersion NVARCHAR(50),
+    VehicleRate DECIMAL(18,2),
+    VehicleWarranty NVARCHAR(100),
+    VehicleBodyNumber NVARCHAR(100),
+    VehicleEngineNumber NVARCHAR(100),
+    CustomerAddProve NVARCHAR(100)
+);
+
+CREATE TABLE Billing (
+    BillNo INT PRIMARY KEY IDENTITY(1,1),
+    CustomerID INT FOREIGN KEY REFERENCES Customers(CustomerID),
+    CustomerName NVARCHAR(100),
+    PolicyNumber INT FOREIGN KEY REFERENCES Policies(PolicyNumber),
+    CustomerAddProve NVARCHAR(100),
+    CustomerPhoneNumber BIGINT,
+    VehicleName NVARCHAR(100),
+    VehicleModel NVARCHAR(100),
+    VehicleRate DECIMAL(18,2),
+    VehicleBodyNumber NVARCHAR(100),
+    VehicleEngineNumber NVARCHAR(100),
+    BillingDate DATE,
+    Amount DECIMAL(18,2)
+);
+
+CREATE TABLE CompanyExpenses (
+    ExpenseID INT PRIMARY KEY IDENTITY(1,1),
+    ExpenseDate DATE,
+    ExpenseType NVARCHAR(100),
+    ExpenseAmount DECIMAL(18,2)
+);
+
+CREATE TABLE Claims (
+    ClaimNumber INT PRIMARY KEY IDENTITY(1,1),
+    PolicyNumber INT FOREIGN KEY REFERENCES Policies(PolicyNumber),
+    PolicyStartDate DATE,
+    PolicyEndDate DATE,
+    CustomerName NVARCHAR(100),
+    PlaceOfAccident NVARCHAR(200),
+    DateOfAccident DATE,
+    InsuredAmount DECIMAL(18,2),
+    ClaimableAmount DECIMAL(18,2)
+);
+
+CREATE TABLE Users (
+    UserID INT PRIMARY KEY IDENTITY(1,1),
+    UserName NVARCHAR(100) UNIQUE,
+    PasswordHash NVARCHAR(255),
+    Role NVARCHAR(50) 
+);

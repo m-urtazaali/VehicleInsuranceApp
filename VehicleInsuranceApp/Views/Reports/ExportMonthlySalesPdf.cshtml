@@ -1,0 +1,25 @@
+﻿@model IEnumerable<dynamic>
+@{
+    Layout = null;
+}
+
+<h2 style="text-align:center">Monthly Sales Report</h2>
+<table style="width:100%; border-collapse:collapse;" border="1">
+    <thead>
+        <tr>
+            <th>Month</th>
+            <th>Policies Sold</th>
+            <th>Total Value</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@System.Globalization.CultureInfo.CurrentCulture.DateTimeFormat.GetMonthName(item.Month)</td>
+                <td>@item.Count</td>
+                <td>$@item.Total</td>
+            </tr>
+        }
+    </tbody>
+</table>

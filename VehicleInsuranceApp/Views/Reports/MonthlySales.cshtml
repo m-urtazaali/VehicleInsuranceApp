@@ -1,0 +1,29 @@
+﻿@model IEnumerable<dynamic>
+@{
+    ViewData["Title"] = "Monthly Sales Report";
+}
+
+<h3>Monthly Policy Sales</h3>
+<a class="btn btn-outline-danger mb-3" href="/Reports/ExportMonthlySalesToPdf" target="_blank">
+    Export to PDF
+</a>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Month</th>
+            <th>Policies Sold</th>
+            <th>Total Value</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@System.Globalization.CultureInfo.CurrentCulture.DateTimeFormat.GetMonthName(item.Month)</td>
+                <td>@item.Count</td>
+                <td>$@item.Total</td>
+            </tr>
+        }
+    </tbody>
+</table>

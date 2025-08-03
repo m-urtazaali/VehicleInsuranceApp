@@ -1,0 +1,100 @@
+@model IEnumerable<VehicleInsuranceApp.Models.Claim>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.PolicyStartDate)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.PolicyEndDate)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.CustomerName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.PlaceOfAccident)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.DateOfAccident)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.InsuredAmount)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ClaimableAmount)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.PolicyNumberNavigation)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Status)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.PolicyStartDate)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.PolicyEndDate)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.CustomerName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.PlaceOfAccident)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.DateOfAccident)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.InsuredAmount)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ClaimableAmount)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.PolicyNumberNavigation.PolicyNumber)
+            </td>
+            
+<td>
+    @if (item.Status == "Pending")
+    {
+        <form asp-action="Approve" method="post" style="display:inline">
+            <input type="hidden" name="id" value="@item.ClaimNumber" />
+            <button class="btn btn-sm btn-success">Approve</button>
+        </form>
+
+        <form asp-action="Reject" method="post" style="display:inline">
+            <input type="hidden" name="id" value="@item.ClaimNumber" />
+            <button class="btn btn-sm btn-danger">Reject</button>
+        </form>
+    }
+    else
+    {
+        <span class="badge bg-secondary">@item.Status</span>
+    }
+</td>
+
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.ClaimNumber">Edit</a> |
+                <a asp-action="Details" asp-route-id="@item.ClaimNumber">Details</a> |
+                <a asp-action="Delete" asp-route-id="@item.ClaimNumber">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

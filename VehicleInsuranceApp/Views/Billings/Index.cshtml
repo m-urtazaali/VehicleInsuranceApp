@@ -1,0 +1,101 @@
+@model IEnumerable<VehicleInsuranceApp.Models.Billing>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.CustomerName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.CustomerAddProve)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.CustomerPhoneNumber)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.VehicleName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.VehicleModel)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.VehicleRate)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.VehicleBodyNumber)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.VehicleEngineNumber)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.BillingDate)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Amount)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Customer)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.PolicyNumberNavigation)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.CustomerName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.CustomerAddProve)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.CustomerPhoneNumber)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.VehicleName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.VehicleModel)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.VehicleRate)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.VehicleBodyNumber)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.VehicleEngineNumber)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.BillingDate)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Amount)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Customer.CustomerId)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.PolicyNumberNavigation.PolicyNumber)
+            </td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.BillNo">Edit</a> |
+                <a asp-action="Details" asp-route-id="@item.BillNo">Details</a> |
+                <a asp-action="Delete" asp-route-id="@item.BillNo">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

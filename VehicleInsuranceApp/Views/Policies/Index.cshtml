@@ -1,0 +1,47 @@
+﻿@model IEnumerable<VehicleInsuranceApp.Models.Policy>
+
+@{
+    ViewData["Title"] = "Policies";
+}
+
+<h2 class="mb-3">Policies List</h2>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary mb-3">+ Create New Policy</a>
+</p>
+
+<div class="table-responsive">
+    <table class="table table-bordered table-hover align-middle">
+        <thead class="table-light">
+            <tr>
+                <th>Policy Date</th>
+                <th>Duration (months)</th>
+                <th>Customer</th>
+                <th>Phone</th>
+                <th>Vehicle No</th>
+                <th>Vehicle</th>
+                <th>Rate</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.PolicyDate?.ToString("yyyy-MM-dd")</td>
+                    <td>@item.PolicyDuration</td>
+                    <td>@item.CustomerName</td>
+                    <td>@item.CustomerPhoneNumber</td>
+                    <td>@item.VehicleNumber</td>
+                    <td>@item.VehicleName</td>
+                    <td>$@item.VehicleRate</td>
+                    <td class="text-center">
+                        <a asp-action="Edit" asp-route-id="@item.PolicyNumber" class="btn btn-sm btn-warning me-1">Edit</a>
+                        <a asp-action="Details" asp-route-id="@item.PolicyNumber" class="btn btn-sm btn-info me-1">Details</a>
+                        <a asp-action="Delete" asp-route-id="@item.PolicyNumber" class="btn btn-sm btn-danger">Delete</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

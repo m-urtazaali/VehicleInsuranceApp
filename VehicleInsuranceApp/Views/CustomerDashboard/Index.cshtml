@@ -1,0 +1,53 @@
+﻿@model CustomerDashboardViewModel
+@{
+    ViewData["Title"] = "My Dashboard";
+}
+
+<div class="container mt-4">
+    <h2>Welcome, @Model.UserName!</h2>
+
+    <div class="row my-4">
+        <div class="col-md-6">
+            <div class="card bg-success text-white">
+                <div class="card-body">
+                    <h5>Active Policies</h5>
+                    <h3>@Model.ActivePolicyCount</h3>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="card bg-info text-white">
+                <div class="card-body">
+                    <h5>Claims Filed</h5>
+                    <h3>@Model.ClaimCount</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <h4>Recent Policies</h4>
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Policy #</th>
+                <th>Vehicle</th>
+                <th>Date</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var policy in Model.Last3Policies)
+            {
+                <tr>
+                    <td>@policy.PolicyNumber</td>
+                    <td>@policy.VehicleName</td>
+                    <td>@policy.PolicyDate?.ToString("yyyy-MM-dd")</td>
+                    <td><a class="btn btn-sm btn-primary" href="/Policies/Details/@policy.PolicyNumber">View</a></td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <a class="btn btn-outline-primary mt-3" href="/Estimates/Create">Generate Estimate</a>
+    <a class="btn btn-outline-primary mt-3" href="/Claims/Create">File Claim</a>
+</div>

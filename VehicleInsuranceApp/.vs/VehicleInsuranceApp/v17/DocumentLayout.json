@@ -1,0 +1,327 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Mustafa Noman\\Desktop\\VehicleInsuranceApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{83DEF786-A26C-4019-8C68-126FFA633838}|VehicleInsuranceApp.csproj|c:\\users\\mustafa noman\\desktop\\vehicleinsuranceapp\\vehicleinsuranceapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{83DEF786-A26C-4019-8C68-126FFA633838}|VehicleInsuranceApp.csproj|solutionrelative:vehicleinsuranceapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83DEF786-A26C-4019-8C68-126FFA633838}|VehicleInsuranceApp.csproj|c:\\users\\mustafa noman\\desktop\\vehicleinsuranceapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{83DEF786-A26C-4019-8C68-126FFA633838}|VehicleInsuranceApp.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83DEF786-A26C-4019-8C68-126FFA633838}|VehicleInsuranceApp.csproj|c:\\users\\mustafa noman\\desktop\\vehicleinsuranceapp\\views\\policies\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{83DEF786-A26C-4019-8C68-126FFA633838}|VehicleInsuranceApp.csproj|solutionrelative:views\\policies\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83DEF786-A26C-4019-8C68-126FFA633838}|VehicleInsuranceApp.csproj|c:\\users\\mustafa noman\\desktop\\vehicleinsuranceapp\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83DEF786-A26C-4019-8C68-126FFA633838}|VehicleInsuranceApp.csproj|solutionrelative:controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83DEF786-A26C-4019-8C68-126FFA633838}|VehicleInsuranceApp.csproj|c:\\users\\mustafa noman\\desktop\\vehicleinsuranceapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83DEF786-A26C-4019-8C68-126FFA633838}|VehicleInsuranceApp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83DEF786-A26C-4019-8C68-126FFA633838}|VehicleInsuranceApp.csproj|c:\\users\\mustafa noman\\desktop\\vehicleinsuranceapp\\views\\customers\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{83DEF786-A26C-4019-8C68-126FFA633838}|VehicleInsuranceApp.csproj|solutionrelative:views\\customers\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83DEF786-A26C-4019-8C68-126FFA633838}|VehicleInsuranceApp.csproj|c:\\users\\mustafa noman\\desktop\\vehicleinsuranceapp\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83DEF786-A26C-4019-8C68-126FFA633838}|VehicleInsuranceApp.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83DEF786-A26C-4019-8C68-126FFA633838}|VehicleInsuranceApp.csproj|c:\\users\\mustafa noman\\desktop\\vehicleinsuranceapp\\views\\reports\\exportpolicies.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{83DEF786-A26C-4019-8C68-126FFA633838}|VehicleInsuranceApp.csproj|solutionrelative:views\\reports\\exportpolicies.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83DEF786-A26C-4019-8C68-126FFA633838}|VehicleInsuranceApp.csproj|c:\\users\\mustafa noman\\desktop\\vehicleinsuranceapp\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83DEF786-A26C-4019-8C68-126FFA633838}|VehicleInsuranceApp.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83DEF786-A26C-4019-8C68-126FFA633838}|VehicleInsuranceApp.csproj|c:\\users\\mustafa noman\\desktop\\vehicleinsuranceapp\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83DEF786-A26C-4019-8C68-126FFA633838}|VehicleInsuranceApp.csproj|solutionrelative:controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83DEF786-A26C-4019-8C68-126FFA633838}|VehicleInsuranceApp.csproj|c:\\users\\mustafa noman\\desktop\\vehicleinsuranceapp\\views\\reports\\renewals.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{83DEF786-A26C-4019-8C68-126FFA633838}|VehicleInsuranceApp.csproj|solutionrelative:views\\reports\\renewals.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83DEF786-A26C-4019-8C68-126FFA633838}|VehicleInsuranceApp.csproj|c:\\users\\mustafa noman\\desktop\\vehicleinsuranceapp\\views\\reports\\lapsed.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{83DEF786-A26C-4019-8C68-126FFA633838}|VehicleInsuranceApp.csproj|solutionrelative:views\\reports\\lapsed.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83DEF786-A26C-4019-8C68-126FFA633838}|VehicleInsuranceApp.csproj|c:\\users\\mustafa noman\\desktop\\vehicleinsuranceapp\\views\\reports\\monthlysales.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{83DEF786-A26C-4019-8C68-126FFA633838}|VehicleInsuranceApp.csproj|solutionrelative:views\\reports\\monthlysales.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83DEF786-A26C-4019-8C68-126FFA633838}|VehicleInsuranceApp.csproj|c:\\users\\mustafa noman\\desktop\\vehicleinsuranceapp\\views\\reports\\exportmonthlysalespdf.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{83DEF786-A26C-4019-8C68-126FFA633838}|VehicleInsuranceApp.csproj|solutionrelative:views\\reports\\exportmonthlysalespdf.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83DEF786-A26C-4019-8C68-126FFA633838}|VehicleInsuranceApp.csproj|c:\\users\\mustafa noman\\desktop\\vehicleinsuranceapp\\views\\reports\\claimsreport.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{83DEF786-A26C-4019-8C68-126FFA633838}|VehicleInsuranceApp.csproj|solutionrelative:views\\reports\\claimsreport.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83DEF786-A26C-4019-8C68-126FFA633838}|VehicleInsuranceApp.csproj|c:\\users\\mustafa noman\\desktop\\vehicleinsuranceapp\\views\\reports\\exportrenewalspdf.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{83DEF786-A26C-4019-8C68-126FFA633838}|VehicleInsuranceApp.csproj|solutionrelative:views\\reports\\exportrenewalspdf.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83DEF786-A26C-4019-8C68-126FFA633838}|VehicleInsuranceApp.csproj|c:\\users\\mustafa noman\\desktop\\vehicleinsuranceapp\\views\\reports\\exportlapsedpdf.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{83DEF786-A26C-4019-8C68-126FFA633838}|VehicleInsuranceApp.csproj|solutionrelative:views\\reports\\exportlapsedpdf.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83DEF786-A26C-4019-8C68-126FFA633838}|VehicleInsuranceApp.csproj|c:\\users\\mustafa noman\\desktop\\vehicleinsuranceapp\\views\\reports\\exportclaimspdf.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{83DEF786-A26C-4019-8C68-126FFA633838}|VehicleInsuranceApp.csproj|solutionrelative:views\\reports\\exportclaimspdf.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ReportsController.cs",
+              "DocumentMoniker": "C:\\Users\\Mustafa Noman\\Desktop\\VehicleInsuranceApp\\Controllers\\ReportsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ReportsController.cs",
+              "ToolTip": "C:\\Users\\Mustafa Noman\\Desktop\\VehicleInsuranceApp\\Controllers\\ReportsController.cs",
+              "RelativeToolTip": "Controllers\\ReportsController.cs",
+              "ViewState": "AgIAAIYAAAAANDMzMzMbwIsAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-02T08:53:56.432Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VehicleInsuranceApp",
+              "DocumentMoniker": "C:\\Users\\Mustafa Noman\\Desktop\\VehicleInsuranceApp\\VehicleInsuranceApp.csproj",
+              "RelativeDocumentMoniker": "VehicleInsuranceApp.csproj",
+              "ToolTip": "C:\\Users\\Mustafa Noman\\Desktop\\VehicleInsuranceApp\\VehicleInsuranceApp.csproj",
+              "RelativeToolTip": "VehicleInsuranceApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-06-02T10:17:20.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mustafa Noman\\Desktop\\VehicleInsuranceApp\\Views\\Policies\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Policies\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Mustafa Noman\\Desktop\\VehicleInsuranceApp\\Views\\Policies\\Index.cshtml",
+              "RelativeToolTip": "Views\\Policies\\Index.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-02T10:29:29.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mustafa Noman\\Desktop\\VehicleInsuranceApp\\Views\\Customers\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Customers\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Mustafa Noman\\Desktop\\VehicleInsuranceApp\\Views\\Customers\\Index.cshtml",
+              "RelativeToolTip": "Views\\Customers\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-02T10:09:31.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Mustafa Noman\\Desktop\\VehicleInsuranceApp\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Mustafa Noman\\Desktop\\VehicleInsuranceApp\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-02T10:04:24.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mustafa Noman\\Desktop\\VehicleInsuranceApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Mustafa Noman\\Desktop\\VehicleInsuranceApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAmwJQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-02T10:02:46.523Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CustomersController.cs",
+              "DocumentMoniker": "C:\\Users\\Mustafa Noman\\Desktop\\VehicleInsuranceApp\\Controllers\\CustomersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CustomersController.cs",
+              "ToolTip": "C:\\Users\\Mustafa Noman\\Desktop\\VehicleInsuranceApp\\Controllers\\CustomersController.cs",
+              "RelativeToolTip": "Controllers\\CustomersController.cs",
+              "ViewState": "AgIAAJEAAAAAAAAAAAAiwK0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-02T10:00:20.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Mustafa Noman\\Desktop\\VehicleInsuranceApp\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Mustafa Noman\\Desktop\\VehicleInsuranceApp\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-02T09:45:21.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ExportPolicies.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mustafa Noman\\Desktop\\VehicleInsuranceApp\\Views\\Reports\\ExportPolicies.cshtml",
+              "RelativeDocumentMoniker": "Views\\Reports\\ExportPolicies.cshtml",
+              "ToolTip": "C:\\Users\\Mustafa Noman\\Desktop\\VehicleInsuranceApp\\Views\\Reports\\ExportPolicies.cshtml",
+              "RelativeToolTip": "Views\\Reports\\ExportPolicies.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAC8AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-02T09:44:36.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Mustafa Noman\\Desktop\\VehicleInsuranceApp\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "C:\\Users\\Mustafa Noman\\Desktop\\VehicleInsuranceApp\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-02T09:43:45.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Renewals.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mustafa Noman\\Desktop\\VehicleInsuranceApp\\Views\\Reports\\Renewals.cshtml",
+              "RelativeDocumentMoniker": "Views\\Reports\\Renewals.cshtml",
+              "ToolTip": "C:\\Users\\Mustafa Noman\\Desktop\\VehicleInsuranceApp\\Views\\Reports\\Renewals.cshtml",
+              "RelativeToolTip": "Views\\Reports\\Renewals.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-02T09:40:04.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Lapsed.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mustafa Noman\\Desktop\\VehicleInsuranceApp\\Views\\Reports\\Lapsed.cshtml",
+              "RelativeDocumentMoniker": "Views\\Reports\\Lapsed.cshtml",
+              "ToolTip": "C:\\Users\\Mustafa Noman\\Desktop\\VehicleInsuranceApp\\Views\\Reports\\Lapsed.cshtml",
+              "RelativeToolTip": "Views\\Reports\\Lapsed.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-02T09:39:41.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MonthlySales.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mustafa Noman\\Desktop\\VehicleInsuranceApp\\Views\\Reports\\MonthlySales.cshtml",
+              "RelativeDocumentMoniker": "Views\\Reports\\MonthlySales.cshtml",
+              "ToolTip": "C:\\Users\\Mustafa Noman\\Desktop\\VehicleInsuranceApp\\Views\\Reports\\MonthlySales.cshtml",
+              "RelativeToolTip": "Views\\Reports\\MonthlySales.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-02T09:38:47.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ExportRenewalsPdf.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mustafa Noman\\Desktop\\VehicleInsuranceApp\\Views\\Reports\\ExportRenewalsPdf.cshtml",
+              "RelativeDocumentMoniker": "Views\\Reports\\ExportRenewalsPdf.cshtml",
+              "ToolTip": "C:\\Users\\Mustafa Noman\\Desktop\\VehicleInsuranceApp\\Views\\Reports\\ExportRenewalsPdf.cshtml",
+              "RelativeToolTip": "Views\\Reports\\ExportRenewalsPdf.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-02T09:37:13.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ExportLapsedPdf.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mustafa Noman\\Desktop\\VehicleInsuranceApp\\Views\\Reports\\ExportLapsedPdf.cshtml",
+              "RelativeDocumentMoniker": "Views\\Reports\\ExportLapsedPdf.cshtml",
+              "ToolTip": "C:\\Users\\Mustafa Noman\\Desktop\\VehicleInsuranceApp\\Views\\Reports\\ExportLapsedPdf.cshtml",
+              "RelativeToolTip": "Views\\Reports\\ExportLapsedPdf.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-02T09:36:26.065Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ExportMonthlySalesPdf.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mustafa Noman\\Desktop\\VehicleInsuranceApp\\Views\\Reports\\ExportMonthlySalesPdf.cshtml",
+              "RelativeDocumentMoniker": "Views\\Reports\\ExportMonthlySalesPdf.cshtml",
+              "ToolTip": "C:\\Users\\Mustafa Noman\\Desktop\\VehicleInsuranceApp\\Views\\Reports\\ExportMonthlySalesPdf.cshtml",
+              "RelativeToolTip": "Views\\Reports\\ExportMonthlySalesPdf.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-02T09:34:45.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ExportClaimsPdf.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mustafa Noman\\Desktop\\VehicleInsuranceApp\\Views\\Reports\\ExportClaimsPdf.cshtml",
+              "RelativeDocumentMoniker": "Views\\Reports\\ExportClaimsPdf.cshtml",
+              "ToolTip": "C:\\Users\\Mustafa Noman\\Desktop\\VehicleInsuranceApp\\Views\\Reports\\ExportClaimsPdf.cshtml",
+              "RelativeToolTip": "Views\\Reports\\ExportClaimsPdf.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-02T09:33:57.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ClaimsReport.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mustafa Noman\\Desktop\\VehicleInsuranceApp\\Views\\Reports\\ClaimsReport.cshtml",
+              "RelativeDocumentMoniker": "Views\\Reports\\ClaimsReport.cshtml",
+              "ToolTip": "C:\\Users\\Mustafa Noman\\Desktop\\VehicleInsuranceApp\\Views\\Reports\\ClaimsReport.cshtml",
+              "RelativeToolTip": "Views\\Reports\\ClaimsReport.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-02T09:32:40.465Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

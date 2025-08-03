@@ -1,0 +1,148 @@
+﻿@using Microsoft.AspNetCore.Http
+@inject IHttpContextAccessor HttpContextAccessor
+
+@{
+    var userName = HttpContextAccessor.HttpContext?.Session.GetString("UserName");
+    var role = HttpContextAccessor.HttpContext?.Session.GetString("Role");
+}
+
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - VehicleInsuranceApp</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/VehicleInsuranceApp.styles.css" asp-append-version="true" />
+    <style>
+        body {
+            display: flex;
+            min-height: 100vh;
+        }
+
+        .sidebar {
+            width: 250px;
+            background-color: var(--bs-body-bg);
+            border-right: 1px solid #ddd;
+            padding: 1rem;
+            transition: all 0.3s ease;
+        }
+
+            .sidebar.collapsed {
+                width: 70px;
+            }
+
+            .sidebar .nav-link {
+                color: var(--bs-body-color);
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+
+        .main-content {
+            flex: 1;
+            padding: 1.5rem;
+        }
+
+        .topbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .theme-toggle {
+            cursor: pointer;
+            padding: 6px 12px;
+            border: none;
+            background: none;
+        }
+
+        .nav-heading {
+            font-weight: 600;
+            font-size: 14px;
+            text-transform: uppercase;
+            margin-top: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Sidebar -->
+    <div id="sidebar" class="sidebar">
+        <button class="btn btn-sm btn-outline-secondary w-100 mb-3" onclick="toggleSidebar()">☰ Menu</button>
+        <h5 class="mb-4">InsuranceApp</h5>
+
+        @if (userName != null)
+        {
+            <div class="mb-3">
+                <span class="fw-bold">Hello:</span> @userName
+            </div>
+
+            @if (role == "Admin")
+            {
+                <div class="nav-heading">Manage</div>
+                <a href="/Dashboard/Index" class="nav-link">Dashboard</a>
+                <a href="/Customers/Index" class="nav-link">Customers</a>
+                <a href="/Vehicles/Index" class="nav-link">Vehicles</a>
+                <a href="/Policies/Index" class="nav-link">Policies</a>
+                <a href="/Billing/Index" class="nav-link">Billing</a>
+                <a href="/Claims/Index" class="nav-link">Claims</a>
+                <a href="/CompanyExpenses/Index" class="nav-link">Expenses</a>
+                <a href="/Reports/Index" class="nav-link">Reports</a>
+            }
+            else if (role == "Customer")
+            {
+                <div class="nav-heading">Account</div>
+                <a href="/CustomerDashboard/Index" class="nav-link">Dashboard</a>
+                <a href="/Estimates/Create" class="nav-link">Get Estimate</a>
+                <a href="/Claims/Create" class="nav-link">File a Claim</a>
+                <a href="/Policies/Index" class="nav-link">My Policies</a>
+                <a href="/Billing/Index" class="nav-link">My Billing</a>
+            }
+
+            <hr />
+            <a href="/Auth/Logout" class="nav-link text-danger">Logout</a>
+        }
+        else
+        {
+            <a href="/Auth/Login" class="nav-link">Login</a>
+            <a href="/Auth/Register" class="nav-link">Register</a>
+        }
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <div class="topbar">
+            <h2 class="h4">@ViewData["Title"]</h2>
+            <button class="theme-toggle btn btn-sm btn-outline-dark" onclick="toggleTheme()">🌙 Theme</button>
+        </div>
+
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+
+        <footer class="border-top text-muted mt-4 pt-3">
+            &copy; 2025 - VehicleInsuranceApp -
+            <a asp-controller="Home" asp-action="Privacy">Privacy</a>
+        </footer>
+    </div>
+
+    <!-- Scripts -->
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    <script>
+        function toggleSidebar() {
+            document.getElementById("sidebar").classList.toggle("collapsed");
+        }
+
+        function toggleTheme() {
+            const html = document.documentElement;
+            const currentTheme = html.getAttribute("data-bs-theme");
+            html.setAttribute("data-bs-theme", currentTheme === "dark" ? "light" : "dark");
+        }
+    </script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

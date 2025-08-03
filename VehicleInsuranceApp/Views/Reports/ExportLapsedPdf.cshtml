@@ -1,0 +1,31 @@
+﻿@model IEnumerable<VehicleInsuranceApp.Models.Policy>
+@{
+    Layout = null;
+}
+
+<h2 style="text-align:center">Lapsed Policies Report</h2>
+<table style="width:100%; border-collapse:collapse;" border="1">
+    <thead>
+        <tr>
+            <th>Policy #</th>
+            <th>Customer Name</th>
+            <th>Vehicle</th>
+            <th>Start Date</th>
+            <th>Duration (months)</th>
+            <th>End Date</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var p in Model)
+        {
+            <tr>
+                <td>@p.PolicyNumber</td>
+                <td>@p.CustomerName</td>
+                <td>@p.VehicleName</td>
+                <td>@p.PolicyDate?.ToString("yyyy-MM-dd")</td>
+                <td>@p.PolicyDuration</td>
+                <td>@p.PolicyEndDate?.ToString("yyyy-MM-dd")</td>
+            </tr>
+        }
+    </tbody>
+</table>
